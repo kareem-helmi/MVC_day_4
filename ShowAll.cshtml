@@ -1,0 +1,12 @@
+﻿@model IEnumerable<SchoolApp.Models.Department>
+
+<h2>All Departments</h2>
+<ul>
+    @foreach (var dept in Model)
+    {
+        <li>
+            @dept.Name - Students: @dept.Students.Count
+            <a href="/Department/ShowDetails/@dept.Id">Details</a>
+        </li>
+    }
+</ul>

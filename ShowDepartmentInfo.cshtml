@@ -1,0 +1,13 @@
+﻿@model SchoolApp.ViewModels.DepartmentVM
+
+<h2>Department: @Model.DepartmentName</h2>
+
+<p><strong>State:</strong> @Model.DepartmentState</p>
+
+<label>Students above 25:</label>
+<select class="form-control">
+    @foreach (var name in Model.StudentNamesAbove25)
+    {
+        <option>@name</option>
+    }
+</select>

@@ -1,0 +1,11 @@
+﻿@model SchoolApp.Models.Department
+
+<h2>Add Department</h2>
+
+<form asp-action="Add" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+    <button type="submit">Save</button>
+</form>
